@@ -1,27 +1,27 @@
 # Skyblock Guide Mod
 
-Fabric mod setup voor Minecraft 1.21.11 met Fabric API.
+Fabric mod setup for Minecraft 1.21.11 with Fabric API.
 
-## Vereisten
+## Requirements
 
 - Java 21
-- Gradle 8.14.3 of nieuwer
+- Gradle 9.2.0 or newer
 
-## Taken
+## Tasks
 
 ```powershell
 gradle runClient
 gradle build
 ```
 
-De gebouwde mod staat daarna in `build/libs`.
+The built mod jar will be generated in `build/libs`.
 
-## Gradle Wrapper toevoegen
+## Add the Gradle Wrapper
 
-Als Gradle lokaal beschikbaar is, kun je een wrapper toevoegen met:
+If Gradle is available locally, you can add a wrapper with:
 
 ```powershell
-gradle wrapper --gradle-version 8.14.3
+gradle wrapper --gradle-version 9.2.0
 ```
 
-Daarna kun je `./gradlew runClient` en `./gradlew build` gebruiken.
+After that, use `./gradlew runClient` and `./gradlew build`.
