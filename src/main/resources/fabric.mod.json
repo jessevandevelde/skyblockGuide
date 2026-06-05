@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "skyblock_guide_mod",
+  "version": "${version}",
+  "name": "Skyblock Guide Mod",
+  "description": "A Fabric mod setup for Minecraft 1.21.11.",
+  "authors": [
+    "Gebruiker"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.skyblockguide.SkyblockGuideMod"
+    ],
+    "client": [
+      "com.example.skyblockguide.client.SkyblockGuideClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
